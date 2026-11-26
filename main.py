@@ -1,6 +1,8 @@
 import os
 
 # Fortune Cookie Funnies — Akun 2 (@wantorieta15): one-line fortune, 109 chars.
+# The fortune is a developer in-joke: an undocumented legacy codebase where
+# one mysterious function holds everything together.
 TEXT = "You will inherit a codebase with no comments and one function named doStuff2_final_FINAL. It is load-bearing."
 
 def main():
